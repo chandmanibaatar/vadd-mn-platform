@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "vadd-mn-platform",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "f9b932df-889c-4b2c-80a2-139ff7b0c7b9",
+			"database_name": "vadd_db"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
